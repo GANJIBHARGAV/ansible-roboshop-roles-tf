@@ -1,0 +1,6 @@
+- name: Installing mongodb playbook
+  hosts: mongodb
+  become: yes
+  roles: # this will automatically load the folder which is present in current working directory
+  - mongodb
+                
